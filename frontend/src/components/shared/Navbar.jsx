@@ -35,7 +35,7 @@ const Navbar = () => {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-            Job<span className="text-indigo-600">Portal</span>
+            Job<span className="text-indigo-600">Orbit</span>
           </h1>
         </div>
         <div className="flex items-center gap-2">
@@ -43,22 +43,47 @@ const Navbar = () => {
             {user && user.role === "recruiter" ? (
               <>
                 <li>
-                  <Link className="transition-colors hover:text-indigo-600" to="/admin/companies">Companies</Link>
+                  <Link
+                    className="transition-colors hover:text-indigo-600"
+                    to="/admin/companies"
+                  >
+                    Companies
+                  </Link>
                 </li>
                 <li>
-                  <Link className="transition-colors hover:text-indigo-600" to="/admin/jobs">Jobs</Link>
+                  <Link
+                    className="transition-colors hover:text-indigo-600"
+                    to="/admin/jobs"
+                  >
+                    Jobs
+                  </Link>
                 </li>
               </>
             ) : (
               <>
                 <li>
-                  <Link className="transition-colors hover:text-indigo-600" to="/">Home</Link>
+                  <Link
+                    className="transition-colors hover:text-indigo-600"
+                    to="/"
+                  >
+                    Home
+                  </Link>
                 </li>
                 <li>
-                  <Link className="transition-colors hover:text-indigo-600" to="/jobs">Jobs</Link>
+                  <Link
+                    className="transition-colors hover:text-indigo-600"
+                    to="/jobs"
+                  >
+                    Jobs
+                  </Link>
                 </li>
                 <li>
-                  <Link className="transition-colors hover:text-indigo-600" to="/browse">Browse</Link>
+                  <Link
+                    className="transition-colors hover:text-indigo-600"
+                    to="/browse"
+                  >
+                    Browse
+                  </Link>
                 </li>
               </>
             )}
